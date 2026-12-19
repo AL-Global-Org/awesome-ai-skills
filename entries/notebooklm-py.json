@@ -1,0 +1,21 @@
+{
+  "name": "Notebooklm Py",
+  "url": "https://github.com/teng-lin/notebooklm-py",
+  "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude...",
+  "category": "frontend-design-ui",
+  "tags": [
+    "agentic-skill",
+    "claude-skills",
+    "gemini-notebook",
+    "gemini-notebook-api"
+  ],
+  "github": "https://github.com/teng-lin/notebooklm-py",
+  "license": "MIT",
+  "stars": 20617,
+  "language": "Python",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

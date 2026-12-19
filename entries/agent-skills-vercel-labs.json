@@ -1,0 +1,14 @@
+{
+  "name": "Agent Skills",
+  "url": "https://github.com/vercel-labs/agent-skills",
+  "description": "Vercel's official collection of agent skills",
+  "category": "coding-engineering",
+  "github": "https://github.com/vercel-labs/agent-skills",
+  "stars": 36108,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

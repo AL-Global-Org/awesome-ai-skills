@@ -1,0 +1,20 @@
+{
+  "name": "Ip As Logo Skill",
+  "url": "https://github.com/s1dashu/ip-as-logo-skill",
+  "description": "A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos.",
+  "category": "frontend-design-ui",
+  "tags": [
+    "codex",
+    "codex-skill",
+    "image-generation",
+    "logo-design"
+  ],
+  "github": "https://github.com/s1dashu/ip-as-logo-skill",
+  "license": "MIT",
+  "stars": 6920,
+  "pushed_at": "2026-11-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

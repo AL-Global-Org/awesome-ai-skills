@@ -1,0 +1,21 @@
+{
+  "name": "Claude Ads",
+  "url": "https://github.com/AgriciDaniel/claude-ads",
+  "description": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits,...",
+  "category": "testing-review-security",
+  "tags": [
+    "agent-skills",
+    "ai",
+    "ai-marketing",
+    "claude-code"
+  ],
+  "github": "https://github.com/AgriciDaniel/claude-ads",
+  "license": "MIT",
+  "stars": 11893,
+  "language": "Python",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

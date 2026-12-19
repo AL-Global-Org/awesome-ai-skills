@@ -1,0 +1,21 @@
+{
+  "name": "openshorts",
+  "url": "https://github.com/mutonby/openshorts",
+  "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo....",
+  "category": "devops-cloud-data",
+  "tags": [
+    "agent-skills",
+    "ai-clip-generator",
+    "ai-clipping",
+    "ai-video-editor"
+  ],
+  "github": "https://github.com/mutonby/openshorts",
+  "license": "MIT",
+  "stars": 10677,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

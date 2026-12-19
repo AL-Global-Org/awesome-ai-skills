@@ -1,0 +1,21 @@
+{
+  "name": "Waza",
+  "url": "https://github.com/tw93/Waza",
+  "description": "Engineering habits you already know, turned into skills AI assistants like Claude Code, Codex and Cursor can run.",
+  "category": "frontend-design-ui",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/tw93/Waza",
+  "license": "MIT",
+  "stars": 7744,
+  "language": "Python",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Reactive Resume",
+  "url": "https://github.com/reactive-resume/reactive-resume",
+  "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
+  "category": "frontend-design-ui",
+  "tags": [
+    "agent-skills",
+    "ai",
+    "dsh-plugin",
+    "hacktoberfest"
+  ],
+  "github": "https://github.com/reactive-resume/reactive-resume",
+  "license": "MIT",
+  "stars": 46716,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

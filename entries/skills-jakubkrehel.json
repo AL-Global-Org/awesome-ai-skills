@@ -1,0 +1,15 @@
+{
+  "name": "skills",
+  "url": "https://github.com/jakubkrehel/skills",
+  "description": "A collection of agent skills that help you build great interfaces.",
+  "category": "coding-engineering",
+  "github": "https://github.com/jakubkrehel/skills",
+  "license": "MIT",
+  "stars": 14313,
+  "language": "Markdown",
+  "pushed_at": "2026-12-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

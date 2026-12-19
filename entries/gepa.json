@@ -1,0 +1,21 @@
+{
+  "name": "gepa",
+  "url": "https://github.com/gepa-ai/gepa",
+  "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
+  "category": "rules-instructions",
+  "tags": [
+    "agent-skills",
+    "coding-agent",
+    "discovery",
+    "distributed-evolutionary"
+  ],
+  "github": "https://github.com/gepa-ai/gepa",
+  "license": "MIT",
+  "stars": 7898,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

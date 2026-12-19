@@ -1,0 +1,21 @@
+{
+  "name": "Drawio Skill",
+  "url": "https://github.com/Agents365-ai/drawio-skill",
+  "description": "Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync,...",
+  "category": "testing-review-security",
+  "tags": [
+    "agent-skills",
+    "architecture",
+    "architecture-diagram",
+    "asyncapi"
+  ],
+  "github": "https://github.com/Agents365-ai/drawio-skill",
+  "license": "MIT",
+  "stars": 11335,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

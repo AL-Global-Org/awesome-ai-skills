@@ -1,0 +1,15 @@
+{
+  "name": "Skills",
+  "url": "https://github.com/MengTo/Skills",
+  "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+  "category": "frontend-design-ui",
+  "github": "https://github.com/MengTo/Skills",
+  "license": "MIT",
+  "stars": 10938,
+  "language": "HTML",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

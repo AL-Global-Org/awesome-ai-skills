@@ -1,0 +1,21 @@
+{
+  "name": "Kami",
+  "url": "https://github.com/tw93/Kami",
+  "description": "‍ Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.",
+  "category": "frontend-design-ui",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex"
+  ],
+  "github": "https://github.com/tw93/Kami",
+  "license": "MIT",
+  "stars": 12864,
+  "language": "HTML",
+  "pushed_at": "2026-12-05",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

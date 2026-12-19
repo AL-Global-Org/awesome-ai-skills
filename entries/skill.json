@@ -1,0 +1,20 @@
+{
+  "name": "skill",
+  "url": "https://github.com/anbeime/skill",
+  "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs...",
+  "category": "devops-cloud-data",
+  "tags": [
+    "agent-skills",
+    "claude-skills",
+    "codex",
+    "deepseek"
+  ],
+  "github": "https://github.com/anbeime/skill",
+  "stars": 10580,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Lieflat Charts",
+  "url": "https://github.com/larashero3-dotcom/lieflat-charts",
+  "description": "Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。",
+  "category": "frontend-design-ui",
+  "tags": [
+    "agent-skills",
+    "charts",
+    "claude-code",
+    "codex"
+  ],
+  "github": "https://github.com/larashero3-dotcom/lieflat-charts",
+  "stars": 7203,
+  "language": "HTML",
+  "pushed_at": "2026-11-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

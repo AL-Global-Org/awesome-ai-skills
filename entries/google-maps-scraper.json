@@ -1,0 +1,21 @@
+{
+  "name": "Google Maps Scraper",
+  "url": "https://github.com/gosom/google-maps-scraper",
+  "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the...",
+  "category": "testing-review-security",
+  "tags": [
+    "agent-skills",
+    "claude-skills",
+    "codex-skills",
+    "distributed-scraper"
+  ],
+  "github": "https://github.com/gosom/google-maps-scraper",
+  "license": "MIT",
+  "stars": 8841,
+  "language": "Go",
+  "pushed_at": "2026-12-04",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Cherry Studio",
+  "url": "https://github.com/CherryHQ/cherry-studio",
+  "description": "Your AI workspace for models, agents, and productivity.",
+  "category": "browser-research-ops",
+  "tags": [
+    "agent-skills",
+    "agent-workspace",
+    "agentic-workspace",
+    "ai-agents"
+  ],
+  "github": "https://github.com/CherryHQ/cherry-studio",
+  "license": "AGPL-3.0",
+  "stars": 54557,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

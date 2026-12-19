@@ -1,0 +1,21 @@
+{
+  "name": "Codex Ppt Skill",
+  "url": "https://github.com/ningzimu/codex-ppt-skill",
+  "description": "GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents",
+  "category": "browser-research-ops",
+  "tags": [
+    "agent-skills",
+    "ai-ppt",
+    "claude-code",
+    "codex"
+  ],
+  "github": "https://github.com/ningzimu/codex-ppt-skill",
+  "license": "MIT",
+  "stars": 8603,
+  "language": "Python",
+  "pushed_at": "2026-11-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

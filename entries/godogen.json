@@ -1,0 +1,21 @@
+{
+  "name": "godogen",
+  "url": "https://github.com/htdt/godogen",
+  "description": "Skills for Claude Code, Codex and Antigravity to build games, and anything else a game engine renders well",
+  "category": "coding-engineering",
+  "tags": [
+    "agent-skills",
+    "antigravity",
+    "babylonjs",
+    "bevy"
+  ],
+  "github": "https://github.com/htdt/godogen",
+  "license": "MIT",
+  "stars": 7758,
+  "language": "Python",
+  "pushed_at": "2026-11-21",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

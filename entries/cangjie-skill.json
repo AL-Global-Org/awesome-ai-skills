@@ -1,0 +1,21 @@
+{
+  "name": "Cangjie Skill",
+  "url": "https://github.com/kangarooking/cangjie-skill",
+  "description": "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）",
+  "category": "seo-marketing-content",
+  "tags": [
+    "agent-workflows",
+    "ai-skills",
+    "automation",
+    "book-to-skill"
+  ],
+  "github": "https://github.com/kangarooking/cangjie-skill",
+  "license": "MIT",
+  "stars": 13848,
+  "language": "Python",
+  "pushed_at": "2026-10-02",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

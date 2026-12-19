@@ -1,0 +1,21 @@
+{
+  "name": "hive",
+  "url": "https://github.com/aden-hive/hive",
+  "description": "Multi-Agent Harness for Production AI",
+  "category": "browser-research-ops",
+  "tags": [
+    "agent",
+    "agent-framework",
+    "agent-skills",
+    "anthropic"
+  ],
+  "github": "https://github.com/aden-hive/hive",
+  "license": "Apache-2.0",
+  "stars": 11226,
+  "language": "Python",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

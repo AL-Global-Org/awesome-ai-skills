@@ -1,0 +1,21 @@
+{
+  "name": "Agent Sprite Forge",
+  "url": "https://github.com/0x0funky/agent-sprite-forge",
+  "description": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
+  "category": "rules-instructions",
+  "tags": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex"
+  ],
+  "github": "https://github.com/0x0funky/agent-sprite-forge",
+  "license": "MIT",
+  "stars": 6896,
+  "language": "Python",
+  "pushed_at": "2026-12-05",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

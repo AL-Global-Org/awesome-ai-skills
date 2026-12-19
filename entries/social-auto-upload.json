@@ -1,0 +1,21 @@
+{
+  "name": "Social Auto Upload",
+  "url": "https://github.com/dreammis/social-auto-upload",
+  "description": "自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili",
+  "category": "seo-marketing-content",
+  "tags": [
+    "agent-skills",
+    "bilibili",
+    "douyin",
+    "tiktok"
+  ],
+  "github": "https://github.com/dreammis/social-auto-upload",
+  "license": "MIT",
+  "stars": 17623,
+  "language": "Python",
+  "pushed_at": "2026-11-27",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

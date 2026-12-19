@@ -1,0 +1,15 @@
+{
+  "name": "Icm Architect",
+  "url": "https://github.com/RinDig/icm-architect",
+  "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "category": "frontend-design-ui",
+  "github": "https://github.com/RinDig/icm-architect",
+  "license": "MIT",
+  "stars": 13512,
+  "language": "Python",
+  "pushed_at": "2026-10-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

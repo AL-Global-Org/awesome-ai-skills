@@ -1,0 +1,15 @@
+{
+  "name": "Agent Skills For Context Engineering",
+  "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context...",
+  "category": "testing-review-security",
+  "github": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "license": "MIT",
+  "stars": 18547,
+  "language": "Python",
+  "pushed_at": "2026-11-27",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "cognee",
+  "url": "https://github.com/topoteretes/cognee",
+  "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
+  "category": "devops-cloud-data",
+  "tags": [
+    "agent-memory",
+    "agent-skills",
+    "ai",
+    "ai-agents"
+  ],
+  "github": "https://github.com/topoteretes/cognee",
+  "license": "Apache-2.0",
+  "stars": 34080,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

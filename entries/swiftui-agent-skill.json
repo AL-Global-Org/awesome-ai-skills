@@ -1,0 +1,14 @@
+{
+  "name": "SwiftUI Agent Skill",
+  "url": "https://github.com/twostraws/SwiftUI-Agent-Skill",
+  "description": "SwiftUI agent skill for Claude Code, Codex, and other AI tools.",
+  "category": "frontend-design-ui",
+  "github": "https://github.com/twostraws/SwiftUI-Agent-Skill",
+  "license": "MIT",
+  "stars": 6792,
+  "pushed_at": "2026-10-26",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

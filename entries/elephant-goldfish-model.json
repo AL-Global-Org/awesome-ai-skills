@@ -1,0 +1,21 @@
+{
+  "name": "Elephant Goldfish Model",
+  "url": "https://github.com/google/elephant-goldfish-model",
+  "description": "Open-source plugin for designing and reviewing software with agents",
+  "category": "testing-review-security",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "antigravity",
+    "claude-code"
+  ],
+  "github": "https://github.com/google/elephant-goldfish-model",
+  "license": "Apache-2.0",
+  "stars": 27602,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

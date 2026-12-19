@@ -1,0 +1,21 @@
+{
+  "name": "OpenCreator",
+  "url": "https://github.com/krillinai/OpenCreator",
+  "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with...",
+  "category": "seo-marketing-content",
+  "tags": [
+    "agent-skills",
+    "codex-cli",
+    "deskop-app",
+    "dubbing"
+  ],
+  "github": "https://github.com/krillinai/OpenCreator",
+  "license": "Apache-2.0",
+  "stars": 15137,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

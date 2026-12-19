@@ -1,0 +1,15 @@
+{
+  "name": "Security Audit Skill",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+  "category": "testing-review-security",
+  "github": "https://github.com/cloudflare/security-audit-skill",
+  "license": "MIT",
+  "stars": 88880,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

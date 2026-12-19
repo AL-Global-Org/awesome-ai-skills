@@ -1,0 +1,21 @@
+{
+  "name": "Gentle Ai",
+  "url": "https://github.com/Gentleman-Programming/gentle-ai",
+  "description": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional...",
+  "category": "testing-review-security",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "claude-code"
+  ],
+  "github": "https://github.com/Gentleman-Programming/gentle-ai",
+  "license": "MIT",
+  "stars": 10050,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

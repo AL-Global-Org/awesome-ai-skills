@@ -1,0 +1,21 @@
+{
+  "name": "Replica Skill",
+  "url": "https://github.com/Jakeschincariol/replica-skill",
+  "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+  "category": "testing-review-security",
+  "tags": [
+    "agent",
+    "agent-skills",
+    "app-clone",
+    "claude"
+  ],
+  "github": "https://github.com/Jakeschincariol/replica-skill",
+  "license": "MIT",
+  "stars": 12574,
+  "language": "Python",
+  "pushed_at": "2026-10-03",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

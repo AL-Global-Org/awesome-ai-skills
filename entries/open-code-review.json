@@ -1,0 +1,21 @@
+{
+  "name": "Open Code Review",
+  "url": "https://github.com/alibaba/open-code-review",
+  "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety,...",
+  "category": "testing-review-security",
+  "tags": [
+    "agent",
+    "agent-skills",
+    "code-review",
+    "code-review-assistant"
+  ],
+  "github": "https://github.com/alibaba/open-code-review",
+  "license": "Apache-2.0",
+  "stars": 59654,
+  "language": "Go",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

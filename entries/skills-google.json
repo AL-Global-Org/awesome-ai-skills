@@ -1,0 +1,20 @@
+{
+  "name": "skills",
+  "url": "https://github.com/google/skills",
+  "description": "Agent Skills for Google products and technologies",
+  "category": "coding-engineering",
+  "tags": [
+    "google",
+    "googlecloud",
+    "skills"
+  ],
+  "github": "https://github.com/google/skills",
+  "license": "Apache-2.0",
+  "stars": 26262,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Superpowers Zh",
+  "url": "https://github.com/jnMetaCode/superpowers-zh",
+  "description": "AI 编程超能力 · 中文增强版 — superpowers（250k+ ）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活",
+  "category": "testing-review-security",
+  "tags": [
+    "agent-skills",
+    "agentic-coding",
+    "ai-coding",
+    "chinese"
+  ],
+  "github": "https://github.com/jnMetaCode/superpowers-zh",
+  "license": "MIT",
+  "stars": 8751,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-08",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

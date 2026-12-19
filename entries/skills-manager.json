@@ -1,0 +1,15 @@
+{
+  "name": "Skills Manager",
+  "url": "https://github.com/xingkongliang/skills-manager",
+  "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+  "category": "rules-instructions",
+  "github": "https://github.com/xingkongliang/skills-manager",
+  "license": "MIT",
+  "stars": 8168,
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

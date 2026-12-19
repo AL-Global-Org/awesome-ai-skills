@@ -1,0 +1,19 @@
+{
+  "name": "xget",
+  "url": "https://github.com/xixu-me/xget",
+  "description": "Ultra-high-performance, secure, all-in-one acceleration engine for developer resources",
+  "category": "coding-engineering",
+  "tags": [
+    "agent-skills",
+    "xget"
+  ],
+  "github": "https://github.com/xixu-me/xget",
+  "license": "AGPL-3.0",
+  "stars": 8227,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

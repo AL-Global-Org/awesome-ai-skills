@@ -1,0 +1,21 @@
+{
+  "name": "impeccable",
+  "url": "https://github.com/pbakaus/impeccable",
+  "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+  "category": "testing-review-security",
+  "tags": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design"
+  ],
+  "github": "https://github.com/pbakaus/impeccable",
+  "license": "Apache-2.0",
+  "stars": 128282,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

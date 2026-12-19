@@ -1,0 +1,15 @@
+{
+  "name": "skills",
+  "url": "https://github.com/vercel-labs/skills",
+  "description": "The open agent skills tool - npx skills",
+  "category": "coding-engineering",
+  "github": "https://github.com/vercel-labs/skills",
+  "license": "MIT",
+  "stars": 44233,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

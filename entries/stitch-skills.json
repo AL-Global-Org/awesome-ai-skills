@@ -1,0 +1,15 @@
+{
+  "name": "Stitch Skills",
+  "url": "https://github.com/google-labs-code/stitch-skills",
+  "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+  "category": "frontend-design-ui",
+  "github": "https://github.com/google-labs-code/stitch-skills",
+  "license": "Apache-2.0",
+  "stars": 18459,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

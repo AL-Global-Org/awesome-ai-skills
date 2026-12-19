@@ -1,0 +1,21 @@
+{
+  "name": "Video Shotcraft",
+  "url": "https://github.com/Vincentwei1021/video-shotcraft",
+  "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+  "category": "testing-review-security",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "claude-code"
+  ],
+  "github": "https://github.com/Vincentwei1021/video-shotcraft",
+  "license": "Apache-2.0",
+  "stars": 27901,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

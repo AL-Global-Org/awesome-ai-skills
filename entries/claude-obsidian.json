@@ -1,0 +1,21 @@
+{
+  "name": "Claude Obsidian",
+  "url": "https://github.com/AgriciDaniel/claude-obsidian",
+  "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge...",
+  "category": "browser-research-ops",
+  "tags": [
+    "agent-skills",
+    "ai-note-taking",
+    "ai-second-brain",
+    "claude-code"
+  ],
+  "github": "https://github.com/AgriciDaniel/claude-obsidian",
+  "license": "MIT",
+  "stars": 17217,
+  "language": "Python",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

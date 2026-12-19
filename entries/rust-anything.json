@@ -1,0 +1,21 @@
+{
+  "name": "Rust Anything",
+  "url": "https://github.com/erkamyaman/rust-anything",
+  "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+  "category": "devops-cloud-data",
+  "tags": [
+    "agent-skills",
+    "claude-code",
+    "cli",
+    "code-migration"
+  ],
+  "github": "https://github.com/erkamyaman/rust-anything",
+  "license": "MIT",
+  "stars": 17512,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

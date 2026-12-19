@@ -1,0 +1,21 @@
+{
+  "name": "Scroll Craft",
+  "url": "https://github.com/nateherkai/scroll-craft",
+  "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
+  "category": "frontend-design-ui",
+  "tags": [
+    "accessibility",
+    "agent-skills",
+    "ai-web-design",
+    "anthropic"
+  ],
+  "github": "https://github.com/nateherkai/scroll-craft",
+  "license": "MIT",
+  "stars": 6562,
+  "language": "JavaScript",
+  "pushed_at": "2026-09-30",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

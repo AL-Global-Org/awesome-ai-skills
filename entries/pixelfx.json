@@ -1,0 +1,21 @@
+{
+  "name": "pixelfx",
+  "url": "https://github.com/patch-gg/pixelfx",
+  "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+  "category": "frontend-design-ui",
+  "tags": [
+    "agent-skills",
+    "animation",
+    "canvas",
+    "claude-code-plugin"
+  ],
+  "github": "https://github.com/patch-gg/pixelfx",
+  "license": "MIT",
+  "stars": 13271,
+  "language": "JavaScript",
+  "pushed_at": "2026-11-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

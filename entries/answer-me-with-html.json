@@ -1,0 +1,21 @@
+{
+  "name": "Answer Me With Html",
+  "url": "https://github.com/QingYunA/answer-me-with-html",
+  "description": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
+  "category": "coding-engineering",
+  "tags": [
+    "agent-skill",
+    "ai-agent",
+    "claude-code",
+    "claude-code-skill"
+  ],
+  "github": "https://github.com/QingYunA/answer-me-with-html",
+  "license": "MIT",
+  "stars": 7034,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

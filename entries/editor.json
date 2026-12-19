@@ -1,0 +1,21 @@
+{
+  "name": "editor",
+  "url": "https://github.com/pascalorg/editor",
+  "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+  "category": "frontend-design-ui",
+  "tags": [
+    "3d",
+    "3d-scanning",
+    "aec",
+    "agent-skills"
+  ],
+  "github": "https://github.com/pascalorg/editor",
+  "license": "MIT",
+  "stars": 26371,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

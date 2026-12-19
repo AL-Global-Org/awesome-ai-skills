@@ -1,0 +1,21 @@
+{
+  "name": "Book To Skill",
+  "url": "https://github.com/virgiliojr94/book-to-skill",
+  "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+  "category": "browser-research-ops",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "book-to-skill",
+    "context-engineering"
+  ],
+  "github": "https://github.com/virgiliojr94/book-to-skill",
+  "license": "MIT",
+  "stars": 40574,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

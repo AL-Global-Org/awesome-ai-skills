@@ -1,0 +1,20 @@
+{
+  "name": "Internet Court Skill",
+  "url": "https://github.com/internet-court/internet-court-skill",
+  "description": "The trust layer for agent-to-agent commerce — natural-language mandates, ERC-7710 delegated permissions, x402 payments, escrow, and dispute resolution as one open, catch-all Agent Skill / Claude Code plugin.",
+  "category": "coding-engineering",
+  "tags": [
+    "a2a",
+    "adjudication",
+    "agent-payments",
+    "agent-skills"
+  ],
+  "github": "https://github.com/internet-court/internet-court-skill",
+  "stars": 7370,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

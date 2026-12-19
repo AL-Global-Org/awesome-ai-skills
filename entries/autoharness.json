@@ -1,0 +1,21 @@
+{
+  "name": "autoharness",
+  "url": "https://github.com/tigerless-labs/autoharness",
+  "description": "Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
+  "category": "coding-engineering",
+  "tags": [
+    "agent-skills",
+    "claude-code",
+    "claude-code-plugin",
+    "llm-agents"
+  ],
+  "github": "https://github.com/tigerless-labs/autoharness",
+  "license": "MIT",
+  "stars": 8600,
+  "language": "Python",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

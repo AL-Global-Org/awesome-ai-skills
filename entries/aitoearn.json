@@ -1,0 +1,21 @@
+{
+  "name": "AiToEarn",
+  "url": "https://github.com/yikart/AiToEarn",
+  "description": "Let's use AI to Earn!",
+  "category": "frontend-design-ui",
+  "tags": [
+    "agent-skills",
+    "auto-publish",
+    "codex-skills",
+    "douyin"
+  ],
+  "github": "https://github.com/yikart/AiToEarn",
+  "license": "MIT",
+  "stars": 30413,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

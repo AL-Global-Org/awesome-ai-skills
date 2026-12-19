@@ -1,0 +1,21 @@
+{
+  "name": "eigent",
+  "url": "https://github.com/eigent-ai/eigent",
+  "description": "Eigent Desktop: The Open-Source and Free Alternative to Claude Cowork",
+  "category": "rules-instructions",
+  "tags": [
+    "agent-framework",
+    "agent-skills",
+    "agentic-ai",
+    "agentic-workflow"
+  ],
+  "github": "https://github.com/eigent-ai/eigent",
+  "license": "Apache-2.0",
+  "stars": 16034,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

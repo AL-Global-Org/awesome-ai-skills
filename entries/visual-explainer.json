@@ -1,0 +1,15 @@
+{
+  "name": "Visual Explainer",
+  "url": "https://github.com/nicobailon/visual-explainer",
+  "description": "Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps",
+  "category": "testing-review-security",
+  "github": "https://github.com/nicobailon/visual-explainer",
+  "license": "MIT",
+  "stars": 11829,
+  "language": "JavaScript",
+  "pushed_at": "2026-11-25",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

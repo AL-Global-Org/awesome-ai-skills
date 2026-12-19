@@ -1,0 +1,20 @@
+{
+  "name": "iPolloWork",
+  "url": "https://github.com/Devin-AXIS/iPolloWork",
+  "description": "An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills, integrated messaging, and editable code, documents,...",
+  "category": "coding-engineering",
+  "tags": [
+    "agent-collaboration",
+    "agent-skills",
+    "ai-agents",
+    "ai-work"
+  ],
+  "github": "https://github.com/Devin-AXIS/iPolloWork",
+  "stars": 7431,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

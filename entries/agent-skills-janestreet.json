@@ -1,0 +1,14 @@
+{
+  "name": "Agent Skills",
+  "url": "https://github.com/janestreet/agent_skills",
+  "description": "Agent Skills — open-source project hosted on GitHub.",
+  "category": "devops-cloud-data",
+  "github": "https://github.com/janestreet/agent_skills",
+  "license": "MIT",
+  "stars": 20599,
+  "pushed_at": "2026-11-30",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

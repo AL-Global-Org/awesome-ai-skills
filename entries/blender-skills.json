@@ -1,0 +1,21 @@
+{
+  "name": "Blender Skills",
+  "url": "https://github.com/arjun988/blender-skills",
+  "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+  "category": "coding-engineering",
+  "tags": [
+    "3d-models",
+    "agent",
+    "agent-skills",
+    "blender"
+  ],
+  "github": "https://github.com/arjun988/blender-skills",
+  "license": "MIT",
+  "stars": 8599,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Claude Red",
+  "url": "https://github.com/SnailSploit/Claude-Red",
+  "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack...",
+  "category": "testing-review-security",
+  "tags": [
+    "claude-ai",
+    "claude-pt",
+    "claude-skills",
+    "redteam"
+  ],
+  "github": "https://github.com/SnailSploit/Claude-Red",
+  "license": "MIT",
+  "stars": 12502,
+  "language": "Python",
+  "pushed_at": "2026-11-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

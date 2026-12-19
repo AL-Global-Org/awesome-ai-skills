@@ -1,0 +1,21 @@
+{
+  "name": "pstack",
+  "url": "https://github.com/backnotprop/pstack",
+  "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering",
+  "category": "coding-engineering",
+  "tags": [
+    "agent-skills",
+    "agentskills",
+    "ai-agents",
+    "antigravity"
+  ],
+  "github": "https://github.com/backnotprop/pstack",
+  "license": "MIT",
+  "stars": 8358,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "zvec",
+  "url": "https://github.com/alibaba/zvec",
+  "description": "A lightweight, lightning-fast, in-process vector database",
+  "category": "devops-cloud-data",
+  "tags": [
+    "agent-skills",
+    "db",
+    "embedded",
+    "faiss"
+  ],
+  "github": "https://github.com/alibaba/zvec",
+  "license": "Apache-2.0",
+  "stars": 16358,
+  "language": "C++",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

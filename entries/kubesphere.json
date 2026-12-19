@@ -1,0 +1,20 @@
+{
+  "name": "kubesphere",
+  "url": "https://github.com/kubesphere/kubesphere",
+  "description": "The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ️",
+  "category": "devops-cloud-data",
+  "tags": [
+    "agent-skills",
+    "ai",
+    "cloud-native",
+    "cncf"
+  ],
+  "github": "https://github.com/kubesphere/kubesphere",
+  "stars": 17108,
+  "language": "Go",
+  "pushed_at": "2026-07-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

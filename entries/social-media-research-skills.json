@@ -1,0 +1,21 @@
+{
+  "name": "Social Media Research Skills",
+  "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+  "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works...",
+  "category": "seo-marketing-content",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-skills"
+  ],
+  "github": "https://github.com/ScrapeCreators/social-media-research-skills",
+  "license": "MIT",
+  "stars": 9766,
+  "language": "Python",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

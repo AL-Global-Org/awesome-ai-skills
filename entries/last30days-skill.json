@@ -1,0 +1,21 @@
+{
+  "name": "Last30days Skill",
+  "url": "https://github.com/mvanhorn/last30days-skill",
+  "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+  "category": "devops-cloud-data",
+  "tags": [
+    "agent-skills",
+    "artificial-intelligence",
+    "automation",
+    "bot"
+  ],
+  "github": "https://github.com/mvanhorn/last30days-skill",
+  "license": "MIT",
+  "stars": 85761,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

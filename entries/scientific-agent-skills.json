@@ -1,0 +1,21 @@
+{
+  "name": "Scientific Agent Skills",
+  "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry,...",
+  "category": "devops-cloud-data",
+  "tags": [
+    "agent-skills",
+    "ai-scientist",
+    "bioinformatics",
+    "chemoinformatics"
+  ],
+  "github": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "license": "MIT",
+  "stars": 60980,
+  "language": "Python",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

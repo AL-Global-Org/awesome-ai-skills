@@ -1,0 +1,21 @@
+{
+  "name": "Fast Anything",
+  "url": "https://github.com/EL4CTEO/fast-anything",
+  "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+  "category": "testing-review-security",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "benchmark",
+    "claude-code"
+  ],
+  "github": "https://github.com/EL4CTEO/fast-anything",
+  "license": "Apache-2.0",
+  "stars": 7916,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

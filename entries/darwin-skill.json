@@ -1,0 +1,21 @@
+{
+  "name": "Darwin Skill",
+  "url": "https://github.com/alchaincyf/darwin-skill",
+  "description": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert.",
+  "category": "testing-review-security",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "autoresearch",
+    "claude-code"
+  ],
+  "github": "https://github.com/alchaincyf/darwin-skill",
+  "license": "MIT",
+  "stars": 7382,
+  "language": "HTML",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}
