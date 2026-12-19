@@ -1,0 +1,16 @@
+{
+  "name": "Anthropic Skills",
+  "url": "https://github.com/anthropics/skills",
+  "description": "Official public repository of reusable Agent Skills (SKILL.md) showing how to package workflows for AI coding agents.",
+  "category": "coding-engineering",
+  "tags": [
+    "official",
+    "skill-md",
+    "claude"
+  ],
+  "github": "https://github.com/anthropics/skills",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

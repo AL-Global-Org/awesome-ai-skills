@@ -1,0 +1,15 @@
+{
+  "name": "Example Agent Skill",
+  "url": "https://github.com/example/example-agent-skill",
+  "description": "Portable SKILL.md package compatible with Claude Code, Codex, Cursor, Copilot, and Antigravity.",
+  "category": "coding-engineering",
+  "tags": [
+    "skill-md",
+    "agent-skills",
+    "codex"
+  ],
+  "github": "https://github.com/example/example-agent-skill",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "codex"
+}

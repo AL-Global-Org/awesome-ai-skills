@@ -1,0 +1,17 @@
+{
+  "name": "GitHub Awesome Copilot",
+  "url": "https://github.com/github/awesome-copilot",
+  "description": "Community-contributed instructions, custom agents, skills, and configurations for GitHub Copilot workflows.",
+  "category": "rules-instructions",
+  "tags": [
+    "copilot",
+    "instructions",
+    "skills"
+  ],
+  "github": "https://github.com/github/awesome-copilot",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "description": "Agentic skills framework and disciplined software development workflow methodology for AI coding assistants.",
+  "category": "coding-engineering",
+  "tags": [
+    "skill-md",
+    "workflow",
+    "tdd"
+  ],
+  "github": "https://github.com/obra/superpowers",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}
