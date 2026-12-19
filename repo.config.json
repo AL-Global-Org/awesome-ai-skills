@@ -1,5 +1,5 @@
 {
-  "protocol": "ai-awesome/v1.1",
+  "protocol": "ai-awesome/v1.2",
   "owner": "buttercannfly",
   "repo": "awesome-ai-skills",
   "title": "Awesome AI Skills",
@@ -8,6 +8,7 @@
   "description": "Curated directory of cross-platform Agent Skills (SKILL.md) & rules for Claude Code, Codex, Cursor, Copilot & Antigravity with automated CI checks.",
   "short_focus": "Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity",
   "max_inactive_days": 180,
+  "require_mcp_signal": false,
   "topics": [
     "awesome",
     "awesome-list",

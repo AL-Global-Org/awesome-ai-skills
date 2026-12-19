@@ -1,14 +1,16 @@
 # ⚡ Awesome AI Skills
 
-[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.1-4f46e5?style=flat-square)](./AGENTS.md)
-[![CI Curation](https://img.shields.io/badge/CI-automated%20quality%20checks-16a34a?style=flat-square)](./.github/workflows/issue-submit.yml)
-[![Entries](https://img.shields.io/badge/entries-130-0284c7?style=flat-square)](./index.json)
+[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
+[![Health Check](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml)
+[![Entries](https://img.shields.io/badge/entries-131-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-skills?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-skills)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
 > Curated directory of cross-platform Agent Skills (SKILL.md), rules, and instructions for Claude Code, Codex, Cursor, Copilot, and Antigravity with automated CI quality checks.
 
+**Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-skills/](https://buttercannfly.github.io/awesome/ai-skills/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
+**Catalog Health:** **131** live-verified entries · **131** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -76,7 +78,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 | `testing-review-security` | Testing, Code Review &amp; Security Audit Skills | 26 |
 | `frontend-design-ui` | Frontend, UI/UX &amp; Design System Skills | 32 |
 | `devops-cloud-data` | DevOps, Cloud, Git &amp; Database Skills | 14 |
-| `seo-marketing-content` | SEO, Growth, Writing &amp; Social Skills | 11 |
+| `seo-marketing-content` | SEO, Growth, Writing &amp; Social Skills | 12 |
 | `browser-research-ops` | Browser Automation, Research &amp; Ops Skills | 14 |
 | `rules-instructions` | Cursor Rules, Copilot Instructions &amp; AGENTS.md | 11 |
 | `other` | Other AI Agent Skills | 0 |
@@ -89,7 +91,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 - [Testing, Code Review & Security Audit Skills](#testing-code-review-security-audit-skills) (26)
 - [Frontend, UI/UX & Design System Skills](#frontend-uiux-design-system-skills) (32)
 - [DevOps, Cloud, Git & Database Skills](#devops-cloud-git-database-skills) (14)
-- [SEO, Growth, Writing & Social Skills](#seo-growth-writing-social-skills) (11)
+- [SEO, Growth, Writing & Social Skills](#seo-growth-writing-social-skills) (12)
 - [Browser Automation, Research & Ops Skills](#browser-automation-research-ops-skills) (14)
 - [Cursor Rules, Copilot Instructions & AGENTS.md](#cursor-rules-copilot-instructions-agentsmd) (11)
 - [Other AI Agent Skills](#other-ai-agent-skills) (0)
@@ -219,6 +221,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 - [Cangjie Skill](https://github.com/kangarooking/cangjie-skill) — 把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills） — `★13.8k` · `Python` · `MIT` · `#agent-workflows` `#ai-skills` `#automation`
 - [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) — AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries &amp; trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn &amp; more. Powered by ScrapeCreators. Works... — `★9.8k` · `Python` · `MIT` · `#agent-skills` `#ai-agents` `#claude-code`
 - [Oh Story Claudecode](https://github.com/zenstory-ai/oh-story-claudecode) — 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels — `★9.6k` · `JavaScript` · `MIT` · `#agent-skills` `#ai-agent` `#ai-novel-writing`
+- [awesome-submitter-skill](https://github.com/buttercannfly/awesome-submitter-skill) — Agent Skill (SKILL.md) with a zero-dependency CLI to audit GitHub awesome-list PR merge velocity, backlog, and rules before submitting. — `★0` · `JavaScript` · `MIT` · `#skill-md` `#awesome-list` `#audit`
 
 ### Browser Automation, Research & Ops Skills
 
@@ -270,4 +273,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **130** · Updated: 2026-12-19_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **131** · Updated: 2026-12-19_

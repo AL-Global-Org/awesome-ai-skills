@@ -21,7 +21,7 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 ## Machine-Readable Endpoints
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/submit.schema.json
-- Complete JSON Index (130 entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json
+- Complete JSON Index (131 entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/entries/_template.json
 
 ## Related Directories
@@ -30,7 +30,7 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 - https://github.com/buttercannfly/awesome-ai-agents — Autonomous Agents, Browser Agents & Multi-Agent Frameworks
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
-## Top Entries (60 / 130)
+## Top Entries (60 / 131)
 - [rea](https://github.com/morluto/rea) [★504k] (testing-review-security): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 - [Superpowers](https://github.com/obra/superpowers) [★341k] (coding-engineering): Agentic skills framework and disciplined software development workflow methodology for AI coding assistants.
 - [ponytail](https://github.com/DietrichGebert/ponytail) [★216k] (rules-instructions): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
@@ -92,4 +92,4 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 - [SkillOpt](https://github.com/microsoft/SkillOpt) [★20.1k] (devops-cloud-data): SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
 - [Agent Skills For Context Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) [★18.5k] (testing-review-security): A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context...
 
-_(Showing top 60 of 130 entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json for the complete catalog.)_
+_(Showing top 60 of 131 entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json for the complete catalog.)_
