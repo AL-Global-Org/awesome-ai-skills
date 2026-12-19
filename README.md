@@ -260,6 +260,18 @@ _No entries in this category yet. Submit a verified project with `"category": "o
 
 ---
 
+## 🏷️ Listed Badge
+
+If your project is listed in this directory, feel free to add this optional badge to your `README.md`:
+
+[![Listed in Awesome AI Skills](https://img.shields.io/badge/Listed_in-Awesome_AI_Skills-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-skills/)
+
+```markdown
+[![Listed in Awesome AI Skills](https://img.shields.io/badge/Listed_in-Awesome_AI_Skills-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-skills/)
+```
+
+---
+
 ## 🔗 Related Directories
 
 Independent companion indexes for adjacent categories (browse or star only if useful):
