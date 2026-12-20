@@ -2,7 +2,7 @@
   "protocol": "ai-awesome/v1.2",
   "repo": "buttercannfly/awesome-ai-skills",
   "title": "Awesome AI Skills",
-  "tagline": "Curated directory of cross-platform Agent Skills (SKILL.md), rules, and instructions for Claude Code, Codex, Cursor, Copilot, and Antigravity with automated CI quality checks.",
+  "tagline": "AI-first curated directory of cross-platform Agent Skills (SKILL.md), rules, and instructions for Claude Code, Codex, Cursor, Copilot, and Antigravity — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "web_url": "https://buttercannfly.github.io/awesome/ai-skills/",
   "admission_policy": {
     "automated_quality_checks": true,
