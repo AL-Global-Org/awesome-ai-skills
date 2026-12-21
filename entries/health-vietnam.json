@@ -1,0 +1,18 @@
+{
+  "name": "Health Vietnam",
+  "url": "https://github.com/healthvietnam/healthvietnam.com",
+  "description": "Five installable SKILL.md skills and .claude-plugin marketplace for multilingual medical Q&A, lab reference units, WHO Asia-Pacific nutrition, and zero-auth Remote MCP (https://healthvietnam.com/mcp).",
+  "category": "other",
+  "tags": [
+    "agent-skills",
+    "claude-skills",
+    "health",
+    "nutrition",
+    "mcp"
+  ],
+  "github": "https://github.com/healthvietnam/healthvietnam.com",
+  "license": "CC-BY-4.0",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
