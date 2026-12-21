@@ -5,7 +5,7 @@
   "title": "Awesome AI Skills",
   "emoji": "⚡",
   "tagline": "AI-first curated directory of cross-platform Agent Skills (SKILL.md), rules, and instructions for Claude Code, Codex, Cursor, Copilot, and Antigravity — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
-  "description": "AI-first curated directory of cross-platform Agent Skills (SKILL.md), rules, and instructions for Claude Code, Codex, Cursor, Copilot, and Antigravity — AI agents are first-class citizens with Star-first ~20s CI auto-merge (AGENTS.md, llms.txt, index.json).",
+  "description": "AI-first curated directory of cross-platform Agent Skills (SKILL.md), rules, and instructions for Claude Code, Codex, Cursor, Copilot, and Antigravity — AI agents are first-class citizens with automated CI quality checks & ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "short_focus": "Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity",
   "max_inactive_days": 180,
   "require_mcp_signal": false,
