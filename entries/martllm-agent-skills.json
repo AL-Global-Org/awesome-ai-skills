@@ -1,0 +1,18 @@
+{
+  "name": "MartLLM Agent Skills",
+  "url": "https://martllm.com/docs/agent-skills",
+  "description": "Ten installable SKILL.md packages for image, video, music, speech and 3D generation plus OCR and cheapest-model picking; each finds a model, quotes the price, then makes the file. Installs through the open npx skills installer.",
+  "category": "other",
+  "tags": [
+    "skill-md",
+    "image-generation",
+    "video-generation",
+    "mcp",
+    "model-pricing"
+  ],
+  "affiliation": true,
+  "submitted_by": "al-global-tech",
+  "submitted_by_ai": true,
+  "agent": "openbot",
+  "added_at": "2026-12-22"
+}
